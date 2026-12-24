@@ -107,7 +107,7 @@ export default function FavoriteHeartButton({
       {/* نقطه‌ی غیرقابل‌مشاهده‌ای که هنگام افزودن، به سمت navbar پرواز می‌کند */}
       <motion.div
         ref={flyingDotRef}
-        className="fixed top-3 left-3 z-[60] pointer-events-none"
+        className="fixed top-0 left-0 z-60 pointer-events-none"
         initial={{ opacity: 0 }}
         style={{ willChange: "transform, opacity" }}
       >
